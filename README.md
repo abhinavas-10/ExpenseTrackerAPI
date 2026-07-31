@@ -29,7 +29,7 @@ A simple and lightweight REST API built with **FastAPI** for managing personal e
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/ExpenseTrackerAPI.git
+git clone https://github.com/abhinavas-10/ExpenseTrackerAPI.git
 cd ExpenseTrackerAPI
 ```
 
@@ -94,22 +94,21 @@ pytest -v
 ```text
 ExpenseTrackerAPI/
 │
-├── expenses.json
-├── requirements.txt
 ├── README.md
+├── AI_NOTES.md
+├── requirements.txt
+├── .gitignore
 ├── src/
 │   ├── __init__.py
 │   ├── main.py
 │   ├── models.py
 │   ├── routes.py
 │   ├── storage.py
-│   └── utils.py
+│   ├── utils.py
+│   └── expenses.json
 │
 └── tests/
     └── test_api.py
-```
-
----
 
 ## API Endpoints
 
@@ -121,7 +120,20 @@ ExpenseTrackerAPI/
 | DELETE | `/expenses/{expense_id}` | Delete an expense by UUID                   |
 
 ---
+## Test Results
 
+The application has been tested using Pytest.
+
+The test suite covers:
+
+- Expense creation
+- Expense retrieval
+- Category filtering
+- Total calculation
+- Expense deletion
+- UUID validation
+- Input validation
+- Edge cases
 ## License
 
 This project was developed as a FastAPI learning project and take-home assignment to demonstrate REST API design, validation, testing, and clean project organization.
