@@ -1,34 +1,58 @@
 # AI Usage Notes
 
 ## AI Tool Used
-
 - ChatGPT
 
 ## How AI Was Used
+ChatGPT was used as a programming assistant to:
+- Explain FastAPI concepts.
+- Suggest a suitable project structure.
+- Review code quality.
+- Suggest validation improvements.
+- Recommend test cases and edge cases.
+- Improve documentation.
 
-AI was used as a programming assistant to:
+## AI-Generated vs. My Work
 
-- Explain FastAPI concepts
-- Suggest project structure
-- Review code quality
-- Suggest improvements for validation
-- Recommend testing scenarios
-- Improve documentation
+### AI Assistance
+- Suggested project structure.
+- Provided explanations of FastAPI features.
+- Suggested improvements for validation and testing.
+- Helped review code quality and debugging.
 
-## Development Process
+### Implemented by Me
+- Implemented the API endpoints.
+- Integrated all code into the project.
+- Organized the application modules.
+- Wrote and modified the final implementation.
+- Tested every endpoint.
+- Fixed bugs and resolved import, project structure, and testing issues.
 
-All implementation was reviewed and integrated manually. The code was tested after each major change using FastAPI and Pytest.
+## Validation and Changes
+Every AI suggestion was reviewed before being used.
 
-## Manual Decisions
-
-I made the following implementation decisions:
-
-- Used UUIDs for expense identifiers.
+I manually:
+- Added UUID-based expense IDs.
 - Chose JSON file storage instead of a database.
-- Organized the application into models, routes, storage, and tests.
 - Added validation for empty and whitespace-only fields.
-- Wrote additional edge-case tests beyond the minimum requirements.
+- Improved error handling.
+- Added additional edge-case tests beyond the minimum requirements.
+- Verified the application by running all tests with Pytest until all tests passed.
+
+## AI Suggestions Not Used
+I decided not to implement Docker support because the assignment required choosing at most one optional bonus. Since FastAPI already provides OpenAPI/Swagger documentation, I kept the project simple and used the built-in Swagger documentation instead.
 
 ## Testing
+The application was tested using Pytest and FastAPI's TestClient.
 
-The application was tested using Pytest and FastAPI's TestClient. All endpoints and validation scenarios were verified before submission.
+The final test suite verifies:
+- Creating expenses
+- Retrieving expenses
+- Filtering by category
+- Calculating totals
+- Deleting expenses
+- Input validation
+- Invalid UUID handling
+- Edge cases
+
+All tests passed successfully before submission.
